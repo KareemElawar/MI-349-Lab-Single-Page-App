@@ -71,6 +71,9 @@ main {
 
 }
 
+/* --- Responsive Vertical Layout --- */
+
+/* --- Given by Claude Code --- */
 #jokes{
     width: 100%;
     max-width: 40rem;
@@ -78,6 +81,7 @@ main {
 
 }
 
+/* --- Given by Claude Code --- */
 .jokes-section p {
     overflow-wrap: break-word;
 }
