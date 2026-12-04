@@ -8,6 +8,10 @@ async function getRandomJoke() {
         const response = await fetch(
             `https://api.humorapi.com/jokes/random?api-key=${HUMOR_API_KEY}`
         );
+        if (response.status === 402) {
+            output.textContent = "Could not load a joke, free plan's daily limit reached.";
+            return;
+        }
         if (!response.ok) throw new Error(`Status ${response.status}`);
         const data = await response.json();
         output.textContent = data.joke;
@@ -56,6 +60,11 @@ async function getRandomMeme() {
         const response = await fetch(
             `https://api.humorapi.com/memes/random?api-key=${HUMOR_API_KEY}&media-type=image`
         );
+        if (response.status === 402) {
+            img.style.display = "none";
+            alert("Could not load a meme, free plan's daily limit reached.");
+            return;
+        }
         if (!response.ok) throw new Error(`Status ${response.status}`);
         const data = await response.json();
         img.src = data.url;
