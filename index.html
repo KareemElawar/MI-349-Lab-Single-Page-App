@@ -11,17 +11,47 @@
 <body>
 
     <header>
-
+        <h1>Click For Jokes</h1>
     </header>
 
     <main>
+        <section id="jokes">
+            <h2>Jokes List</h2>
 
+            <article class="jokes-section">
+            <div>
+                <h3>Random Joke</h3>
+                <button class="btn" onclick="getRandomJoke()">Randomize</button>
+                <p id="randomJoke">Joke goes here</p>
+            </div>
+            </article>
+
+            <article class="jokes-section">
+            <div>
+                <h3>Random Dad Joke</h3>
+                <button class="btn" onclick="getDadJoke()">Randomize</button>
+                <p id="dadJoke">Joke goes here</p>
+            </div>
+            </article>
+
+            <article class="jokes-section">
+            <div>
+                <h3>Random Chuck Noris Joke</h3>
+                <button class="btn" onclick="getChuckJoke()">Randomize</button>
+                <p id="chuckJoke">Joke goes here</p>
+            </div>
+            </article>
+
+            <article class="jokes-section">
+            <div>
+                <h3>Random Meme</h3>
+                <button class="btn" onclick="getRandomMeme()">Randomize</button>
+                <img src="" width="560" height="315" alt="Random Meme" id="randomMeme" style="display: none;">
+            </div>
+            </article>
+        </section>
     </main>
-
-    <!-- Footer Section -->
-    <footer>
-        <p>&copy; Footer.</p>
-    </footer>
+    <script src="script.js"></script>
 
 </body>
 </html>

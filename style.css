@@ -29,19 +29,7 @@
     --font-main: "Open Sans", Arial, sans-serif;
 }
 
-/* --- Header logo --- 
-nav img {
-    display: block;
-    width: 4rem;
-    height: 4rem;
-    margin: 0; 
-    border-radius: 0.75rem;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
-}*/
-
 /* --- Page base --- */
-
-*, *::before, *::after { box-sizing: border-box; }
 
 body {
     display: grid;
@@ -72,72 +60,27 @@ header {
     text-align: center;
 }
 
-/* --- Navigation --- 
-nav {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.75rem;
-}
-
-nav ul {
-    display: flex;
-    flex-wrap: wrap; 
-    justify-content: center;
-    gap: 0.5rem;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-nav li {
-    margin: 0;
-}
-
-nav a {
-    display: inline-block;
-    padding: 0.4rem 1.1rem;
-    border-radius: 2rem;
-    color: var(--color-white);
-    font-weight: 600;
-    text-decoration: none;
-}
-
-nav a:hover {
-    background-color: var(--color-accent);
-    color: var(--color-dark);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
-    transform: rotate(-4deg);
-} */
-
 /* --- Main Content --- */
 main {
     grid-area: main;
     display: grid;
     gap: 1.5rem;
     align-content: start;
+    justify-items: center;
+    padding: 0 1rem;
+
 }
 
-main, footer {
-    width: min(100% - 2rem, 52rem); 
-    margin-inline: auto;
-}
-
-/* --- Sections --- 
-section {
-    margin-bottom: 0; 
-    padding: 1.25rem; 
-    background-color: var(--color-navy);
-    border-radius: 1rem;
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.5);
-}*/
-
-/* --- Intro --- 
-#intro {
-    background-color: var(--color-accent);
-    color: var(--color-dark);
+#jokes{
+    width: 100%;
+    max-width: 40rem;
     text-align: center;
-}*/
+
+}
+
+.jokes-section p {
+    overflow-wrap: break-word;
+}
 
 /* --- Headings --- */
 h1 {
@@ -161,60 +104,11 @@ h3 {
     font-weight: 600;
 }
 
-
-/*
-    Claude code helped me with the responsive design changes to my Project Cards section.
-
-    The prompt was, "Write the CSS for the Project Cards section so that 
-    it uses CSS Grid for the layout of the section and Flexbox inside each 
-    project card. Make sure it would work well on mobile."
-
-    I already have Claude the whole HTML and CSS files just so it could tell 
-    what the layout and content should be / what the intent was.
-
-    The output was the #projects, #project h2, and the display/flex/width adjustments
-*/
-
-/* --- Project Cards --- 
-#projects {
-    display: grid;
-    gap: 1.5rem;
-}
-
-#projects h2 { 
-    grid-column: 1 / -1; 
-}
-
-.project-summary {
-    display: flex; 
-    margin-bottom: 0;
-    padding: 1.25rem;
-    background-color: var(--color-dark);
-    border: 2px solid var(--color-accent);
-    border-radius: 1rem;
-    transition: box-shadow 0.3s;
-}
-
-.project-summary > div {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-}
-
-.project-summary a[target="_blank"] {
-    margin-top: auto; 
-    align-self: flex-start;
-}
-
-.project-summary:hover {
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
-}*/
-
 /* --- Media --- */
-.project-summary img,
-.project-summary iframe {
+.jokes-section img,
+.jokes-section iframe {
     display: block;
-    width: 100%;
+    width: 50%;
     height: auto;
     aspect-ratio: 16 / 9;
     margin: 0 auto 1rem;
@@ -223,14 +117,8 @@ h3 {
     box-shadow: 0 6px 14px rgba(0, 0, 0, 0.6);
 }
 
-/* --- Links --- 
-a {
-    color: var(--color-accent);
-    font-weight: 600;
-}*/
-
-/* --- Games Buttons --- */
-a[target="_blank"] {
+/* --- Buttons --- */
+.btn {
     display: inline-block;
     padding: 0.5rem 1.25rem;
     background-color: var(--color-accent);
@@ -241,31 +129,3 @@ a[target="_blank"] {
     text-decoration: none;
     transform: rotate(-2deg);
 }
-
-/* --- Footer --- */
-footer {
-    grid-area: footer; 
-    margin-bottom: 2rem;
-    padding: 1rem;
-    background-color: var(--color-navy);
-    border-radius: 1rem;
-    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.4);
-    text-align: center;
-}
-
-/* --- Breakpoints --- 
-@media (min-width: 600px) {
-    nav { flex-direction: row; justify-content: space-between; }
-    section { padding: 1.5rem 2rem; }
-}
-
-@media (min-width: 800px) {
-    #projects { grid-template-columns: repeat(2, 1fr); }
-    .project-summary:first-of-type { grid-column: 1 / -1; }
-}
-
-@media (min-width: 1200px) {
-    main, footer { width: min(100% - 6rem, 75rem); }
-    #projects { grid-template-columns: repeat(3, 1fr); }
-    .project-summary:first-of-type { grid-column: auto; }
-}*/
